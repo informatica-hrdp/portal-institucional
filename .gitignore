@@ -1,0 +1,11 @@
+# Videos pesados: se conservan solo en disco, no se versionan en Git
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.wmv
+*.flv
+*.m4v
+*.mpg
+*.mpeg
