@@ -1,0 +1,51 @@
+body{
+    background: black;
+    font-weight: bold;
+    font-family: 'Lato', sans-serif;
+}
+table{
+    width: 100%;
+    background: black;    
+}
+td{
+    border: 1px solid black;
+    padding: 5px 10px;
+    font-size: 42px;
+    line-height: 1;
+}
+.rojo{
+    background-color: red;
+    color: white;
+}
+.naranja{
+    background-color: orange;
+    color: black;
+}
+.amarillo{
+    background-color: yellow;
+    color: black;
+}
+.verde{
+    background-color: green;
+    color: white;
+}
+.azul{
+    background-color: blue;
+    color: white;  
+}
+.marron{
+    background-color: #78281F;
+    color: white;  
+}
+.td{
+    border: 1px solid black;
+    padding: 5px 10px;
+    font-size: 35px;
+    line-height: 1;
+    margin: 0;
+}
+.fschica{
+    font-size: 18px;
+    padding-left: 20px;
+}
+
