@@ -1,0 +1,15 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: portal-institucional:latest
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    expose:
+      - "80"
+    volumes:
+      # Videos del reproductor (en el repo estan ignorados por peso).
+      # En Dokploy puedes definir VIDEOS_PATH con una ruta absoluta del servidor.
+      - "${VIDEOS_PATH:-./REPRODUCTORDEVIDEO/Videos}:/usr/share/nginx/html/reproductor/Videos:ro"

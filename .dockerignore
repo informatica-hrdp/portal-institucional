@@ -1,0 +1,17 @@
+.git
+.gitignore
+.gitattributes
+.github
+.env
+.env.*
+*.md
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules
+server.cjs
+server.cjs.map
+REPRODUCTORDEVIDEO/Videos
+REPRODUCTORDEVIDEO/*.php
+REPRODUCTORDEVIDEO/Reproductor2.html
+assets/index-hJmfYXyz.js
